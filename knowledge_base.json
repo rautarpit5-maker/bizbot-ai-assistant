@@ -1,0 +1,14 @@
+[
+ {"title": "About Codenixia", "keywords": ["company", "who", "pune", "website"],
+  "content": "Codenixia is a technology company based in Pune (www.codenixia.com) that runs an AI / LLM / Automation Internship Program for students."},
+ {"title": "Internship program", "keywords": ["internship", "intern", "program", "learn", "ai", "llm", "automation"],
+  "content": "The AI / LLM / Automation Internship Program lets students work on practical projects such as AI assistants, LLM integrations and business automation workflows."},
+ {"title": "Selection process", "keywords": ["selection", "round", "assessment", "test", "shortlist", "process"],
+  "content": "Selection starts with a practical Round-1 assessment: shortlisted students build an AI-powered business assistant and submit a GitHub link, live link, demo video, architecture diagram and README. A final interaction round follows."},
+ {"title": "Skills needed", "keywords": ["skills", "requirements", "python", "prerequisite", "eligible", "eligibility", "beginner"],
+  "content": "Basic Python and curiosity about AI are the main requirements. Knowing Flask, APIs or databases helps. Use of AI tools is allowed but candidates must understand their own work."},
+ {"title": "Technologies used", "keywords": ["technology", "tools", "stack", "openai", "gemini", "langchain", "database"],
+  "content": "Typical technologies are Python, Flask or FastAPI, OpenAI or Gemini APIs, LangChain, vector databases, SQLite or MongoDB, and Docker with cloud deployment."},
+ {"title": "Fees, dates and enrollment", "keywords": ["fee", "fees", "price", "cost", "dates", "duration", "enroll", "enrol", "apply", "register", "stipend"],
+  "content": "Exact fees, dates and duration are shared by the team directly. Please submit the contact form with your details and the Codenixia team will get back to you."}
+]

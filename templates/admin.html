@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Admin - {{ company }}{% endblock %}
+{% block body %}
+<main class="wrap wide">
+  <div class="bar"><h1>Dashboard</h1>
+    <span><a href="/admin/export.csv">Download leads (CSV)</a> &nbsp; <a href="/admin/logout">Sign out</a></span></div>
+  <section class="stats">
+    {% for label, value in stats.items() %}<div class="stat"><b>{{ value }}</b><span>{{ label }}</span></div>{% endfor %}
+  </section>
+
+  <h2>Leads</h2>
+  <div class="scroll"><table>
+    <tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Interest</th><th>Message</th><th>Status</th><th>Created (UTC)</th></tr>
+    {% for l in leads %}<tr><td>{{ l.id }}</td><td>{{ l.name }}</td><td>{{ l.email }}</td><td>{{ l.phone }}</td>
+      <td>{{ l.interest }}</td><td>{{ l.message }}</td><td><span class="tag {{ l.status }}">{{ l.status }}</span></td><td>{{ l.created_at }}</td></tr>
+    {% else %}<tr><td colspan="8">No leads yet. Submit the form on the home page.</td></tr>{% endfor %}
+  </table></div>
+
+  <h2>Automation log</h2>
+  <div class="scroll"><table>
+    <tr><th>Time</th><th>Lead</th><th>Step</th><th>Status</th><th>Detail</th></tr>
+    {% for g in logs %}<tr><td>{{ g.created_at }}</td><td>{{ g.lead_id }}</td><td>{{ g.step }}</td>
+      <td><span class="tag {{ g.status }}">{{ g.status }}</span></td>
+      <td><details><summary>{{ (g.detail or '')[:60] }}</summary><pre>{{ g.detail }}</pre></details></td></tr>
+    {% else %}<tr><td colspan="5">No automation runs yet.</td></tr>{% endfor %}
+  </table></div>
+
+  <h2>Recent chat messages</h2>
+  <div class="scroll"><table>
+    <tr><th>Time</th><th>Session</th><th>Role</th><th>Message</th></tr>
+    {% for c in chats %}<tr><td>{{ c.created_at }}</td><td>{{ c.session_id[:8] }}</td><td>{{ c.role }}</td><td>{{ c.content }}</td></tr>
+    {% else %}<tr><td colspan="4">No chats yet.</td></tr>{% endfor %}
+  </table></div>
+</main>
+{% endblock %}
