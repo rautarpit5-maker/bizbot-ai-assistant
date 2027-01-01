@@ -4,8 +4,6 @@ Round-1 assessment project for the Codenixia AI / LLM / Automation Internship.
 A web app where visitors chat with an AI assistant, submit their details as a lead, and trigger an automation
 workflow that drafts and sends a personalised email. An admin dashboard shows all leads, chats and workflow logs.
 
-**Live demo:** `<paste your Render URL>`  |  **Demo video:** `<paste link>`
-
 ## Modules (mapped to the brief)
 
 | Required module | Implementation |
